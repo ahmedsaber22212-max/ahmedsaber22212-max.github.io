@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Saber | Professional Video Editor · مونتير فيديو</title>
+<meta name="description" content="Ahmed Saber, video editor: UGC, ads, medical and AI videos. أحمد صابر، مونتاج وصناعة محتوى.">
+<meta property="og:title" content="Ahmed Saber | Professional Video Editor"><meta property="og:image" content="ahmed.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahmed Saber","jobTitle":"Video Editor","telephone":"+201043739821"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030305;--card:#10121c;--ink:#f1f0ec;--mute:#9a9caa;--acc:#e8b44c}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Manrope,Cairo,sans-serif}
+a{color:inherit;text-decoration:none}[lang=ar]{font-family:Cairo,sans-serif;direction:rtl;color:var(--mute);display:block}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;padding-block:20px;gap:12px}nav div{display:flex;gap:18px;color:var(--mute)}
+header{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px}
+h1{font-size:clamp(3rem,9vw,6.5rem);line-height:.98;font-weight:800;letter-spacing:-.04em}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.2}
+header img{width:100%;max-width:420px;justify-self:center;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+.btn{display:inline-block;padding:12px 26px;border-radius:40px;border:1px solid #444;margin:20px 8px 0 0;font:600 15px Manrope;cursor:pointer;background:none;color:var(--ink)}
+.btn.on{background:var(--acc);border-color:var(--acc);color:#111}
+.timeline{height:44px;margin:30px 0;position:relative;overflow:hidden;background:repeating-linear-gradient(90deg,var(--card) 0 110px,var(--bg) 110px 114px)}
+.timeline:after{content:"";position:absolute;top:0;bottom:0;width:2px;background:var(--acc);animation:play 9s linear infinite}
+@keyframes play{from{left:0}to{left:100%}}
+section{padding-top:90px}
+iframe{width:100%;border:0;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);padding:24px;border-radius:12px;transition:transform .25s}.card:hover{transform:translateY(-4px)}
+.v{aspect-ratio:9/16;background:var(--card);border:0;border-radius:12px;cursor:pointer;background-size:cover;color:var(--ink);font-size:2rem}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#04210f;padding:12px 20px;border-radius:40px;font-weight:800}
+footer{padding:90px 0 100px;text-align:center}
+@media(max-width:700px){header{grid-template-columns:1fr}nav div{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+.js section,.js footer{opacity:0;transform:translateY(24px);transition:.7s}.js .in{opacity:1;transform:none}
+</style></head><body>
+<nav class="w"><b>Ahmed Saber</b><div><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
+<header class="w"><div><h1>Ahmed Saber</h1><h2>Professional Video Editor</h2>
+<p>Edits that hold attention and help your brand sell. 2 years of experience.</p>
+<p lang="ar">مونتاج يشد المشاهد ويساعد البراند بتاعك يبيع. خبرة سنتين.</p>
+<a class="btn on" href="#work">View My Work</a><a class="btn" href="#contact">Contact Me</a></div>
+<img src="ahmed.jpg" alt="Ahmed Saber, video editor"></header>
+<div class="timeline" aria-hidden="true"></div>
+<main class="w">
+<section id="work"><h2>Selected work</h2><p lang="ar">أعمالي</p><div id="tabs"></div><div id="gallery"></div></section>
+<section id="services"><h2>Services</h2><p lang="ar">خدماتي</p><div class="grid" id="srv"></div></section>
+</main>
+<footer class="w" id="contact"><h2>Let’s make your next video</h2><p lang="ar">خلينا نعمل الفيديو الجاي سوا</p>
+<a class="btn on" href="https://wa.me/201043739821">WhatsApp 010 4373 9821</a>
+<a class="btn" href="https://www.facebook.com/share/19J3JaJWy6/">Facebook</a>
+<a class="btn" href="https://www.instagram.com/cuts.by.ahmed">Instagram</a></footer>
+<a class="wa" href="https://wa.me/201043739821" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script>
+// لإضافة فيديو بشكل Grid: حط ID الفيديو من لينك Drive جوه videos
+const work=[
+{name:"UGC",folder:"1GKQaIzxrEclwKKUiZsG709T8lBmo6dG_",videos:[]},
+{name:"Commercial Ads",folder:"1AKiVtEacQvESnK9IYank817xSzSxhMzN",videos:[]},
+{name:"Medical & Dental",folder:"1RafnCUaXuZ5Jnn8NMiRbYjx28PAxpHIA",videos:[]},
+{name:"AI Videos",folder:"1aJ6xOz4UNzLfF9rHSMBg80SSeKwbf6yj",videos:[]},
+{name:"Voice Over",folder:"1gFGwKrWf_UuhbhJTIuYR7sXBC0wf0T2V",videos:[]}];
+// Social Media Reels: حط ID الفولدر بين العلامتين والقسم هيظهر لوحده
+const reels="";if(reels)work.splice(2,0,{name:"Social Media Reels",folder:reels,videos:[]});
+const D="https://drive.google.com/";
+function show(i){const c=work[i];
+[...tabs.children].forEach((b,n)=>b.classList.toggle("on",n==i));
+gallery.innerHTML=c.videos.length?'<div class="grid">'+c.videos.map(id=>`<button class="v" data-id="${id}" aria-label="Play video" style="background-image:url(${D}thumbnail?id=${id}&sz=w600)">▶</button>`).join("")+'</div>'
+:`<iframe loading="lazy" title="${c.name}" height="520" style="margin-top:24px;background:#fff" src="${D}embeddedfolderview?id=${c.folder}#grid"></iframe><a class="btn" target="_blank" href="${D}drive/folders/${c.folder}">Open all ${c.name}</a>`}
+work.forEach((c,i)=>{const b=document.createElement("button");b.className="btn";b.textContent=c.name;b.onclick=()=>show(i);tabs.append(b)});
+gallery.onclick=e=>{const b=e.target.closest(".v");if(b)b.outerHTML=`<iframe class="v" allow="autoplay;fullscreen" allowfullscreen src="${D}file/d/${b.dataset.id}/preview"></iframe>`};
+show(0);
+if("IntersectionObserver" in window){document.documentElement.classList.add("js");const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}}));document.querySelectorAll("section,footer").forEach(el=>o.observe(el))}
+srv.innerHTML=[["Video Editing","مونتاج الفيديو"],["Social Media Content","محتوى السوشيال ميديا"],["Commercial Ads","إعلانات تجارية"],["UGC Editing","مونتاج UGC"],["Medical Content","محتوى طبي"],["AI Video Production","فيديوهات بالذكاء الاصطناعي"],["Voice Over","تعليق صوتي"]].map(s=>`<div class="card"><h3>${s[0]}</h3><p lang="ar">${s[1]}</p></div>`).join("");
+</script></body></html>
